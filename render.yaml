@@ -7,7 +7,7 @@ services:
     startCommand: "gunicorn skillmatch.wsgi"
     envVars:
       - key: PYTHON_VERSION
-        value: "3.10"
+        value: "3.14.3"
       - key: DJANGO_SETTINGS_MODULE
         value: "skillmatch.settings"
       - key: SECRET_KEY
